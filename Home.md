@@ -32,9 +32,9 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 ## 3. Integration and Deployment
 
-- **CI/CD Pipelines:** Implement CI/CD pipelines for automated testing and deployment.
-- **Automated Tests:** Include automated tests for code changes.
-- **Deployment:** Automate deployment processes to staging and production environments.
+- **Files:** Any files mentioned in the documentation (or other parts of the repository) must be included in the repository. In the case of an external file, a link must be provided to that source.
+- **Tests:** Include automated tests for code changes.
+- **Deployment:** Automate deployment processes code setup and running.
 
 ## 4. Issue Tracking
 
@@ -44,9 +44,11 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 ## 5. Documentation
 
-- **README:** Keep the README up to date with project information.
-- **Inline Comments:** Use inline code comments for clarity.
-- **Wiki:** Maintain a project wiki for detailed documentation.
+- **README:** Keep the README up to date with project information. Use this [README](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/README.md) as a template when creating your own. Please follow the format of the README provided.
+- **Inline Comments:** All code should include inline code comments for clarity.
+
+### Optional
+- You can create separate files for the various sections (Authors, Contact, Acknowledgements, etc.) of the README. If you do so, please include the link to the file in its corresponding section of the README.
 
 ## 6. Security
 
