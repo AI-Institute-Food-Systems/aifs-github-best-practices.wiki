@@ -32,6 +32,7 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 ## 3. Integration and Deployment
 
+- **Location:** The project repository does not need to be created in the AIFS GitHub. It can be created in your personal team GitHub, but AIFS should still have access to the repository.
 - **Files:** Any files mentioned in the documentation (or other parts of the repository) must be included in the repository. In the case of an external file, a link must be provided to that source.
 - **Tests:** Include automated tests for code changes.
 - **Deployment:** Automate deployment processes code setup and running.
