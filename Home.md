@@ -6,21 +6,20 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 1. [Repository Setup](#repository-setup)
 2. [Collaboration](#collaboration)
-3. [Code Reviews](#code-reviews)
-4. [Continuous Integration and Deployment (CI/CD)](#continuous-integration-and-deployment-cicd)
-5. [Issue Tracking](#issue-tracking)
-6. [Documentation](#documentation)
-7. [Security](#security)
-8. [Community Engagement](#community-engagement)
+3. [Integration and Deployment](#integration-and-deployment)
+4. [Issue Tracking](#issue-tracking)
+5. [Documentation](#documentation)
+6. [Security](#security)
+7. [Peer Reviews](#peer-reviews)
 
 ## 1. Repository Setup
 
-- **Name:** Create a clear and meaningful repository name.
-- **Description:** 
-- **Visibility:** 
+- **Name:** Use the standard [naming conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/Naming%20Conventions.md) to create a clear and meaningful repository name.
+- **Description:** Use the standard [description conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/Description%20Conventions.md) to create a clear and meaningful repository description.
+- **Visibility:** Select between a public or private repository.
 - **README:** Include a comprehensive README file with project information and usage instructions.
-- **.gitignore:** 
-- **license:** 
+- **.gitignore:** Use .gitignore for project files that should not be included in the repository. GitHub provides templates to choose from when creating a repository. [Here](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/.gitignore) is an example of a .gitignore for Python projects.
+- **license:** Always include an appropriate license to share your project. Github has the option to choose from various licenses when creating a repository. [Here](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/LICENSE) is an example of the Apache License 2.0.
 - **Branching:** Establish a branching strategy (e.g., feature branches, main/master).
 - **Project Structure:** Maintain a well-organized project structure.
 
@@ -31,47 +30,41 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 - **Pull Requests:** Encourage the use of pull requests (PRs) for code changes.
 - **Code of Conduct:** Promote a welcoming and inclusive environment by adopting a code of conduct.
 
-## 3. Peer Reviews
+## 3. Integration and Deployment
+
+- **CI/CD Pipelines:** Implement CI/CD pipelines for automated testing and deployment.
+- **Automated Tests:** Include automated tests for code changes.
+- **Deployment:** Automate deployment processes to staging and production environments.
+
+## 4. Issue Tracking
+
+- **Issue Templates:** Use issue templates to standardize issue creation.
+- **Labels:** Apply labels for categorizing and prioritizing issues.
+- **Assignment:** Assign issues to team members for ownership.
+
+## 5. Documentation
+
+- **README:** Keep the README up to date with project information.
+- **Inline Comments:** Use inline code comments for clarity.
+- **Wiki:** Maintain a project wiki for detailed documentation.
+
+## 6. Security
+
+- **Access Control:** Manage access control to protect sensitive information.
+- **Dependency Scanning:** Regularly scan for vulnerabilities in dependencies.
+- **Security Policies:** Define and enforce security policies.
+
+## 7. Peer Reviews
 
 - **Reviewers:** Each project will be assigned another AIFS team to review the repository (Cross peer-review).
 - **Clear Guidelines:** The peer-reviews are to ensure the repository adheres to specifications (e.g. code runs correctly, documentation is present, etc.). A checklist will be provided for the peer review.
 - **Feedback:** Provide constructive and respectful feedback during code reviews.
 - **Approval Process:** The AIFS dev-team will be responsible for the final repository review before it is linked on the AIFS webpage.
 
-## 4. Continuous Integration and Deployment (CI/CD)
-
-- **CI/CD Pipelines:** Implement CI/CD pipelines for automated testing and deployment.
-- **Automated Tests:** Include automated tests for code changes.
-- **Deployment:** Automate deployment processes to staging and production environments.
-
-## 5. Issue Tracking
-
-- **Issue Templates:** Use issue templates to standardize issue creation.
-- **Labels:** Apply labels for categorizing and prioritizing issues.
-- **Assignment:** Assign issues to team members for ownership.
-
-## 6. Documentation
-
-- **README:** Keep the README up to date with project information.
-- **Inline Comments:** Use inline code comments for clarity.
-- **Wiki:** Maintain a project wiki for detailed documentation.
-
-## 7. Security
-
-- **Access Control:** Manage access control to protect sensitive information.
-- **Dependency Scanning:** Regularly scan for vulnerabilities in dependencies.
-- **Security Policies:** Define and enforce security policies.
-
-## 8. Community Engagement
-
-- **Contributions:** Welcome external contributions through PRs.
-- **Issue Responses:** Respond promptly to issues and engage with the community.
-- **Discussions:** Encourage open discussions and decision-making.
-
 ## Conclusion
 
 By following these GitHub best practices, we aim to create a collaborative and efficient development environment. Remember that best practices may evolve, so we should continuously review and adapt our processes to improve our projects.
 
-Feel free to contribute to this document with additional best practices or suggestions to benefit our organization's development efforts.
+Feel free to contact the AIFS dev-team with any questions or comments.
 
 [Back to the Wiki Home](../wiki)
