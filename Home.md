@@ -70,4 +70,4 @@ By following these GitHub best practices, we aim to create a collaborative and e
 
 Feel free to contribute to this document with additional best practices or suggestions to benefit our organization's development efforts.
 
-[Back to the Wiki Home](../../wiki)
+[Back to the Wiki Home](../wiki)
