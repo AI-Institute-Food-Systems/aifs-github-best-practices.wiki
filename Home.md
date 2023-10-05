@@ -14,8 +14,8 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 ## 1. Repository Setup
 
-- **Name:** Use the standard [naming conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/Naming%20Conventions.md) to create a clear and meaningful repository name.
-- **Description:** Use the standard [description conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/Description%20Conventions.md) to create a clear and meaningful repository description.
+- **Name:** Use the standard [naming conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/naming_conventions.md) to create a clear and meaningful repository name.
+- **Description:** Use the standard [description conventions](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/description_conventions.md) to create a clear and meaningful repository description.
 - **Visibility:** Select between a public or private repository.
 - **README:** Include a comprehensive README file with project information and usage instructions.
 - **.gitignore:** Use .gitignore for project files that should not be included in the repository. GitHub provides templates to choose from when creating a repository. [Here](https://github.com/AI-Institute-Food-Systems/aifs-github-best-practices/blob/main/.gitignore) is an example of a .gitignore for Python projects.
