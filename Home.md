@@ -4,13 +4,13 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 
 ## Table of Contents
 
-1. [Repository Setup](#repository-setup)
-2. [Collaboration](#collaboration)
-3. [Integration and Deployment](#integration-and-deployment)
-4. [Issue Tracking](#issue-tracking)
-5. [Documentation](#documentation)
-6. [Security](#security)
-7. [Peer Reviews](#peer-reviews)
+1. [Repository Setup](#1-repository-setup)
+2. [Collaboration](#2-collaboration)
+3. [Integration and Deployment](#3-integration-and-deployment)
+4. [Issue Tracking](#4-issue-tracking)
+5. [Documentation](#5-documentation)
+6. [Security](#6-security)
+7. [Peer Reviews](#7-peer-reviews)
 
 ## 1. Repository Setup
 
