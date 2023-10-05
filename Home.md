@@ -1,6 +1,6 @@
 # GitHub Best Practices
 
-Welcome to the GitHub Best Practices guide for our organization! This document outlines key practices and guidelines for using GitHub effectively within our projects. Following these practices will help us maintain consistency, streamline collaboration, and enhance the quality of our code.
+Welcome to the AIFS GitHub Best Practices guide! This document outlines key practices and guidelines for using GitHub effectively within our projects. Following these practices will help us maintain consistency, streamline collaboration, and enhance the quality of our code.
 
 ## Table of Contents
 
@@ -15,10 +15,14 @@ Welcome to the GitHub Best Practices guide for our organization! This document o
 
 ## 1. Repository Setup
 
-- **Organization:** Create a clear and meaningful repository name.
+- **Name:** Create a clear and meaningful repository name.
+- **Description:** 
+- **Visibility:** 
+- **README:** Include a comprehensive README file with project information and usage instructions.
+- **.gitignore:** 
+- **license:** 
 - **Branching:** Establish a branching strategy (e.g., feature branches, main/master).
 - **Project Structure:** Maintain a well-organized project structure.
-- **README:** Include a comprehensive README file with project information and usage instructions.
 
 ## 2. Collaboration
 
@@ -27,12 +31,12 @@ Welcome to the GitHub Best Practices guide for our organization! This document o
 - **Pull Requests:** Encourage the use of pull requests (PRs) for code changes.
 - **Code of Conduct:** Promote a welcoming and inclusive environment by adopting a code of conduct.
 
-## 3. Code Reviews
+## 3. Peer Reviews
 
-- **Reviewers:** Assign code reviewers for each PR.
-- **Clear Guidelines:** Define clear code review guidelines and expectations.
+- **Reviewers:** Each project will be assigned another AIFS team to review the repository (Cross peer-review).
+- **Clear Guidelines:** The peer-reviews are to ensure the repository adheres to specifications (e.g. code runs correctly, documentation is present, etc.). A checklist will be provided for the peer review.
 - **Feedback:** Provide constructive and respectful feedback during code reviews.
-- **Approval Process:** Require approval before merging PRs.
+- **Approval Process:** The AIFS dev-team will be responsible for the final repository review before it is linked on the AIFS webpage.
 
 ## 4. Continuous Integration and Deployment (CI/CD)
 
