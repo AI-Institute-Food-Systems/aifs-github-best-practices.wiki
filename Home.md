@@ -11,6 +11,7 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 5. [Documentation](#5-documentation)
 6. [Security](#6-security)
 7. [Peer Reviews](#7-peer-reviews)
+8. [Resources](#8-resources)
 
 ## 1. Repository Setup
 
@@ -63,6 +64,12 @@ Welcome to the AIFS GitHub Best Practices guide! This document outlines key prac
 - **Clear Guidelines:** The peer-reviews are to ensure the repository adheres to specifications (e.g. code runs correctly, documentation is present, etc.). A checklist will be provided for the peer review.
 - **Feedback:** Provide constructive and respectful feedback during code reviews.
 - **Approval Process:** The AIFS dev-team will be responsible for the final repository review before it is linked on the AIFS webpage.
+
+## 8. Resources
+
+- **FoodAtlas:** https://github.com/IBPA/FoodAtlas
+- **Google:** https://github.com/google/jax
+- **Apple:** https://github.com/apple/foundationdb
 
 ## Conclusion
 
